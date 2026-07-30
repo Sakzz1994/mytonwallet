@@ -3,6 +3,7 @@ import './global/init';
 import './util/handleError';
 import './util/bigintPatch';
 
+import { inject } from '@vercel/analytics';
 import React from './lib/teact/teact';
 import TeactDOM from './lib/teact/teact-dom';
 import { getActions, getGlobal } from './global';
@@ -31,6 +32,9 @@ if (DEBUG) {
   // eslint-disable-next-line no-console
   console.log('>>> INIT');
 }
+
+// Initialize Vercel Web Analytics
+inject();
 
 if (STRICTERDOM_ENABLED) {
   enableStrict();
