@@ -303,6 +303,8 @@ export default function createConfig(
         'bn.js': path.join(__dirname, 'node_modules/bn.js/lib/bn.js'),
         // By default, the bundle for Node is imported
         tronweb: path.join(__dirname, 'node_modules/tronweb/dist/TronWeb.js'),
+        // Alias react to teact for @vercel/analytics compatibility
+        react: path.join(__dirname, 'src/lib/teact/teact.ts'),
       },
     },
 

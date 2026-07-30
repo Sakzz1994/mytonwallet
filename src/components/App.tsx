@@ -1,3 +1,4 @@
+import { Analytics } from '@vercel/analytics/react';
 import React, { memo, useEffect, useLayoutEffect } from '../lib/teact/teact';
 import { getActions, withGlobal } from '../global';
 
@@ -299,6 +300,7 @@ function App({
         </>
       )}
       {withBottomBar && <BottomBar />}
+      <Analytics />
     </>
   );
 }
